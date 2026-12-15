@@ -1,5 +1,7 @@
 # About Me:
-I enjoy building applications and turning ideas into working products. My experience spans Android development with Kotlin and Jetpack Compose, cross-platform apps with React Native, and web development with React. I focus on clean interfaces, maintainable code, and well-structured applications.<br>
+I enjoy building applications, solving real-world problems, and turning ideas into working products. My experience spans Python, Java, Kotlin, applied AI/ML, mobile application development, and backend integration.
+
+I work with machine learning, computer vision, Generative AI, REST APIs, and relational databases, alongside building and maintaining production applications. I focus on clean architecture, intuitive interfaces, application security, maintainable code, and performance optimization.<br>
 
 
 ## Socials:
